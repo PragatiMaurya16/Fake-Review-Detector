@@ -6,7 +6,7 @@ The application analyzes product reviews and predicts whether a review is **Genu
 
 ## Live Demo
 
-🌐 Streamlit App: https://fake-review-detector-160704.streamlit.app/
+Streamlit App: https://fake-review-detector-160704.streamlit.app/
 
 
 ## Problem Statement
