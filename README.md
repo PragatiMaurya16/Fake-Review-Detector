@@ -6,7 +6,7 @@ The application analyzes product reviews and predicts whether a review is **Genu
 
 ## Live Demo
 
-Streamlit App: https://fake-review-detector-160704.streamlit.app/
+App: https://fake-review-detector-160704.streamlit.app/
 
 
 ## Problem Statement
@@ -167,10 +167,7 @@ Prediction Output
 
 Pragati Maurya
 
-B.Tech Student | Machine Learning & Data Science Enthusiast
-
-GitHub:
-https://github.com/PragatiMaurya16
+B.Tech Student | Machine Learning & Data Science Enthusiast | Aspiring Python Developer
 
 
 ## Support
